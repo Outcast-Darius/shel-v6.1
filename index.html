@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>homepage</title>
+<style>
+body{
+     background: linear-gradient(to bottom,#181617,#4b4a45);    
+        padding: 0;    
+        margin: 0;
+        background-blend-mode: multiply;
+        align-items: center;
+        display: flex   ;
+        flex-direction: column;
+        height: 100vh;
+        margin-top: 0;
+        padding-top: 0;    
+        transition: all 0.8s ease-in-out;
+        background-image: ();
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+}
+header{
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    box-shadow: 2px 0 0 #EEEBD9;
+    position: fixed;
+
+
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-left: 25%;
+    width: 50%;
+    border-radius: 0.625rem;
+    background-color: white;
+    height: 2rem;
+
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1rem;
+
+}
+nav a:hover{
+    font-weight: bold;
+    transition: color 0.3s ease;
+
+}
+#sign{
+    position: absolute;
+    right: 2rem;
+    top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #03b0f5;
+    color: white;
+    border: none;
+    border-radius: 0.925rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 0 5px #03b0f5;
+
+
+}
+#sign:hover{
+    background-color: #02f1d2;
+    box-shadow: 0 0 10px #f40ffc;
+    transition: .5s ease-in-out;
+
+
+}
+@media (max-width: 768px) {
+    nav {
+        width: 80%;
+        margin-left: 8%;
+    }
+    #sign {
+        right: 1rem;
+        top: 3.2rem;
+        padding: 0.2rem;
+    
+    
+    }
+    header{
+        padding-bottom: 2.5rem;
+    
+    
+    }
+#sign{
+    margin-left: 90%;
+    font-size: 10px;
+    margin-top: -1rem;
+
+}
+
+
+
+}
+.profile{
+    margin-left: 92%;
+    margin-top: -1.82rem;
+    margin-bottom: 1rem;
+    width: 2rem;    
+    height: 2rem;
+    overflow: hidden;
+    border-radius: 50%;
+
+
+
+}
+image{
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%; 
+    object-fit: cover;
+    overflow: hidden;
+
+}    
+
+
+
+</style>
+
+</head>
+<body>
+      <header>
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="BOOK.HTML">Book</a>
+    <a href="RENT.HTML">Pay</a>
+    <a href="HOUSE.HTML">House</a>
+    
+    
+    </nav>
+    
+    <button id="sign"><a href="LOGIN.HTML">Sign In </a></button>
+    
+    <div class="profile" id="profile">
+    <a href="PROFILE.HTML"><img src="/1000528038.jpg" alt="profile photo" id="profileImg" ></a>
+   </div>
+    
+    
+    </header>
+    
+    <div class="container">
+        <div class="slider">
+            <!--<img src="" alt="sliding image" id="slide">
+            <img src="" alt="sliding iage" id="slide">
+            <img src="" alt="sliding image" id="slide">
+            <img src="" alt="sliding image" id="slide">
+            <img src="" alt="sliding image" id="slide">
+            <img src="" alt="sliding image" id="slide"> images will be injected using javascript  -->                    
+                       
+    
+    
+        </div>
+    
+    </div>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <footer>
+    
+    
+    </footer>
+    
+    <script>
+    
+     const dp = document.getElementById("profile");
+const sign = document.querySelector("#sign");
+
+const logg = localStorage.getItem("loggedInUser");
+const pass1 = localStorage.getItem("password1");
+const pass = localStorage.getItem("password");
+
+function showDp() {
+    if (pass && pass1) {
+        dp.style.display = "block";
+        sign.style.display = "none";
+    } else {
+        dp.style.display = "none";
+        sign.style.display = "block";
+    }
+}
+
+window.onload = showDp;
+
+    
+    
+    </script>
+    
+</body>
+</html>
